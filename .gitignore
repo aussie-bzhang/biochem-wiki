@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+*.egg-info/
+
+# Anaconda / Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Secrets
+*.key
+.env
+zhipuai_key.txt
+
+# Raw materials (large, not for public repo)
+raw/
+converted_md/
+
+# Build artifacts
+vault_checkpoint.json
+vault_build_log.json
+fix_log.json
+conversion_log.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian internals
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/plugins/*/data.json

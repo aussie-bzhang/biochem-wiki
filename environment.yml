@@ -1,0 +1,11 @@
+name: biochem-wiki
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - zhipuai>=2.0.0
+    - markitdown>=0.1.5
+    - pathlib

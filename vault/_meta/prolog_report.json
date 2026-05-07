@@ -1,0 +1,116 @@
+{
+  "total": 13,
+  "PASS": 13,
+  "FAIL": 0,
+  "WARN": 0,
+  "UNKNOWN": 0,
+  "CONTRADICTION": 0,
+  "health_score": 1.0,
+  "failures": [],
+  "details": [
+    {
+      "page": "KB_self_test",
+      "claim_type": "kb_self",
+      "subject": "biochemistry.pl",
+      "status": "PASS",
+      "message": "KB self-test: 19 PASS, 0 FAIL",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "reaction",
+      "subject": "hexokinase",
+      "status": "PASS",
+      "message": "[PASS] demo | hexokinase: glucose -> glucose_6p\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Ille",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "reaction",
+      "subject": "pfk1",
+      "status": "PASS",
+      "message": "[PASS] demo | pfk1: fructose_6p -> fructose_16bp\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Ill",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "reaction",
+      "subject": "pyruvate_kinase",
+      "status": "PASS",
+      "message": "[PASS] demo | pyruvate_kinase: pep -> pyruvate\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Illeg",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "reaction",
+      "subject": "citrate_synthase",
+      "status": "PASS",
+      "message": "[PASS] demo | citrate_synthase: acetyl_coa -> citrate\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "regulation",
+      "subject": "pfk1",
+      "status": "PASS",
+      "message": "[PASS] demo | pfk1 inhibited by atp\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Illegal multibyt",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "regulation",
+      "subject": "pfk1",
+      "status": "PASS",
+      "message": "[PASS] demo | pfk1 activated by amp\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Illegal multibyt",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "regulation",
+      "subject": "pfk1",
+      "status": "PASS",
+      "message": "[PASS] demo | pfk1 activated by fructose_26bp\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Illega",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "regulation",
+      "subject": "pfk1",
+      "status": "PASS",
+      "message": "[PASS] demo | pfk1 inhibited by citrate\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Illegal mult",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "regulation",
+      "subject": "hexokinase",
+      "status": "PASS",
+      "message": "[PASS] demo | hexokinase inhibited by glucose_6p\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Ill",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "thermodynamics",
+      "subject": "pfk1",
+      "status": "PASS",
+      "message": "[PASS] demo | pfk1 irreversible: DG=-14.2 kJ/mol\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Ill",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "thermodynamics",
+      "subject": "pgi",
+      "status": "PASS",
+      "message": "[PASS] demo | pgi reversible: DG=2.2 kJ/mol\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':157:70: Illegal ",
+      "confidence": 1.0
+    },
+    {
+      "page": "demo",
+      "claim_type": "thermodynamics",
+      "subject": "pyruvate_kinase",
+      "status": "PASS",
+      "message": "[PASS] demo | pyruvate_kinase irreversible: DG=-31.4 kJ/mol\nWarning: f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl:156:\nWarning:    'f:/llm wiki/github - bio-chemitry/rules/biochemistry.pl':",
+      "confidence": 1.0
+    }
+  ]
+}

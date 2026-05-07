@@ -1,0 +1,63 @@
+name: BioChemWiki Quality Check
+
+on:
+  push:
+    paths:
+      - 'vault/**'
+      - 'rules/**'
+      - 'pipeline/**'
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install SWI-Prolog
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y swi-prolog
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install zhipuai markitdown
+
+      - name: Run Prolog KB self-test
+        run: |
+          swipl -q -g "consult('rules/biochemistry.pl'), run_all_checks, halt."
+
+      - name: Run Prolog vault scan
+        env:
+          ZHIPUAI_API_KEY: ${{ secrets.ZHIPUAI_API_KEY }}
+        run: |
+          python pipeline/prolog_verifier.py
+
+      - name: Check health score
+        run: |
+          python -c "
+          import json, sys
+          try:
+              r = json.load(open('vault/_meta/prolog_report.json'))
+              score = r.get('health_score', 0)
+              print('Health score: %.3f' % score)
+              fails = r.get('FAIL', 0)
+              if fails > 5:
+                  print('FAIL: %d verification failures exceed threshold' % fails)
+                  sys.exit(1)
+              print('OK')
+          except FileNotFoundError:
+              print('No report yet - skipping')
+          "
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prolog-verification-report
+          path: vault/_meta/prolog_report.json

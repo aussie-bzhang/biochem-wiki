@@ -1,0 +1,2993 @@
+[
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch11_Study_Pack.md",
+    "file_stem": "Ch11_Study_Pack",
+    "title": "Biological Membranes and Transport Study Pack",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "cell_signaling"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "membrane lipids",
+      "glycerophospholipids",
+      "kinetics",
+      "cell signaling"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of membrane lipids with detailed sub-maps."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch12_Biosignaling_StudyPack.md",
+    "file_stem": "Ch12_Biosignaling_StudyPack",
+    "title": "Biosignaling Complete Study Pack",
+    "primary_topic": "cell_signaling",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "GPCRs",
+      "G protein cycle",
+      "second messenger systems",
+      "receptor tyrosine kinases",
+      "Ras/MAP kinase cascade"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of biosignaling mechanisms with detailed diagrams and pathways."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch13_Study_Pack.md",
+    "file_stem": "Ch13_Study_Pack",
+    "title": "Chapter 13: Bioenergetics & Biochemical Reaction Types",
+    "primary_topic": "metabolism/glycolysis",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Laws of Thermodynamics",
+      "Energy Conservation",
+      "Entropy",
+      "Open Systems",
+      "Bioenergetics",
+      "Reaction Types",
+      "Phosphorylation",
+      "ATP",
+      "Oxidation-Reduction",
+      "Reduction Potentials",
+      "NAD⁺ & NADP⁺",
+      "FAD & FMN",
+      "ΔG",
+      "ΔG'°",
+      "ΔH",
+      "ΔS",
+      "ΔE'°",
+      "Nernst equation"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of bioenergetics and reaction types with detailed mind map and thermodynamics laws."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch14_Study_Pack.md",
+    "file_stem": "Ch14_Study_Pack",
+    "title": "Chapter 14 — Complete Study Pack",
+    "primary_topic": "metabolism/glycolysis",
+    "secondary_topics": [
+      "metabolism/gluconeogenesis",
+      "metabolism/integration"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "Glycolysis steps",
+      "Glucose-6-phosphate",
+      "Energy investment",
+      "PFK-1",
+      "Gluconeogenesis",
+      "Bypass reactions"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of glycolysis and related pathways."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch15_Mock_Test.md",
+    "file_stem": "Ch15_Mock_Test",
+    "title": "Chapter 15 Principles of Metabolic Regulation Mock Test",
+    "primary_topic": "metabolism/integration",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "metabolic regulation",
+      "allosteric enzymes",
+      "signal transduction",
+      "kinetic analysis"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of metabolic regulation concepts with a focus on GAMSAT-style questions."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch15_Tutorial_Discussion_Guide.md",
+    "file_stem": "Ch15_Tutorial_Discussion_Guide",
+    "title": "Principles of Metabolic Regulation Tutorial",
+    "primary_topic": "metabolism/integration",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Metabolic regulation levels",
+      "Metabolic Control Analysis",
+      "Glycolysis and gluconeogenesis regulation",
+      "F-2,6-BP as a master switch",
+      "cAMP → PKA cascade",
+      "Enzyme deficiencies and metabolic consequences"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of metabolic regulation with a focus on enzyme kinetics and integration."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch16_TCA_Cycle_Study_Pack.md",
+    "file_stem": "Ch16_TCA_Cycle_Study_Pack",
+    "title": "The Citric Acid Cycle — Complete Study Pack",
+    "primary_topic": "metabolism/TCA_cycle",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Citric Acid Cycle",
+      "Acetyl-CoA production",
+      "PDH complex",
+      "Regulation of cycle",
+      "Kinetics of reactions"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage with interactive elements."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch17_Study_Pack.md",
+    "file_stem": "Ch17_Study_Pack",
+    "title": "Fatty Acid Catabolism — Complete Study Pack",
+    "primary_topic": "metabolism/fatty_acid_metabolism",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Fatty acid digestion",
+      "Carnitine shuttle",
+      "β-oxidation",
+      "Ketone bodies",
+      "Acetyl-CoA",
+      "TCA cycle"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of fatty acid catabolism with detailed mind maps and infographics."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch18_Study_Pack.md",
+    "file_stem": "Ch18_Study_Pack",
+    "title": "Chapter 18: Amino Acid Oxidation and the Production of Urea",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "metabolism/amino_acid_catabolism",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "Amino acid oxidation",
+      "Urea cycle",
+      "Nitrogen disposal",
+      "Transamination",
+      "Oxidative deamination",
+      "Glucose-alanine cycle",
+      "Glutamate dehydrogenase",
+      "Ureotelic and ammonotelic excretion",
+      "TCA cycle link",
+      "Carbon skeleton fate",
+      "Clinical conditions"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of amino acid metabolism and urea cycle with visual aids."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch19_Study_Pack.md",
+    "file_stem": "Ch19_Study_Pack",
+    "title": "Chapter 19: Oxidative Phosphorylation — Complete Study Pack",
+    "primary_topic": "metabolism/oxidative_phosphorylation",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Oxidative Phosphorylation",
+      "Electron Transport Chain",
+      "ATP Synthesis",
+      "Complexes",
+      "CoQ, Cyt c",
+      "H₂O Formation"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of oxidative phosphorylation with detailed maps and concepts."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch20_Study_Pack.md",
+    "file_stem": "Ch20_Study_Pack",
+    "title": "Photosynthesis and Carbohydrate Synthesis in Plants",
+    "primary_topic": "biomolecules/carbohydrates",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Photosynthesis",
+      "Carbohydrate synthesis",
+      "Light reactions",
+      "Carbon fixation",
+      "ATP synthesis",
+      "Calvin cycle",
+      "Starch synthesis",
+      "Sucrose synthesis",
+      "Cellulose synthesis"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of photosynthesis and carbohydrate synthesis with detailed mind maps."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch21_Lipid_Biosynthesis_Study_Pack.md",
+    "file_stem": "Ch21_Lipid_Biosynthesis_Study_Pack",
+    "title": "Lipid Biosynthesis — Complete Study Pack",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Fatty acid synthesis",
+      "TAGs",
+      "Phospholipids",
+      "Cholesterol",
+      "Steroids",
+      "FAS complex",
+      "ACC regulation",
+      "Citrate shuttle",
+      "Elongation/desaturation",
+      "Essential FAs"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of lipid biosynthesis with detailed mind maps."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch22_Comprehensive_Study_Pack.md",
+    "file_stem": "Ch22_Comprehensive_Study_Pack",
+    "title": "Biosynthesis of Amino Acids, Nucleotides, and Related Molecules",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "biomolecules/nucleic_acids",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Amino acid biosynthesis",
+      "Nucleotide synthesis",
+      "Nitrogen metabolism",
+      "Porphyrin & Heme",
+      "Purine & Pyrimidine de novo synthesis"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive study pack with mind maps and concept maps."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch23_Complete_Study_Pack.md",
+    "file_stem": "Ch23_Complete_Study_Pack",
+    "title": "Hormonal Regulation and Integration of Mammalian Metabolism",
+    "primary_topic": "metabolism/integration",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Hormone structures and functions",
+      "Receptor mechanisms",
+      "Tissue-specific metabolism",
+      "Hormonal regulation of fuel",
+      "Obesity and body mass",
+      "Metabolic syndrome and T2D"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of hormonal regulation and metabolism integration"
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch24_Study_Pack.md",
+    "file_stem": "Ch24_Study_Pack",
+    "title": "GENES AND CHROMOSOMES",
+    "primary_topic": "molecular_biology/gene_regulation",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "molecular_biology/transcription"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "chromosomal elements",
+      "viral genomes",
+      "bacterial chromosomes",
+      "eukaryotic chromosomes",
+      "centromere",
+      "telomere"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of chromosomal elements and their structure."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch26_RNA_Metabolism_Study_Pack.md",
+    "file_stem": "Ch26_RNA_Metabolism_Study_Pack",
+    "title": "RNA Metabolism — Complete Study Pack",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "molecular_biology/transcription",
+      "molecular_biology/translation"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "DNA-dependent RNA synthesis",
+      "RNA processing",
+      "RNA-dependent RNA and DNA synthesis"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of RNA metabolism with detailed mind maps and section overviews."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch27_Protein_Metabolism_Study_Pack.md",
+    "file_stem": "Ch27_Protein_Metabolism_Study_Pack",
+    "title": "Protein Metabolism — Complete Study Pack",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "molecular_biology/translation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Codons",
+      "Properties of code",
+      "Translation machinery",
+      "Post-translational modifications",
+      "Signal sequences",
+      "Ubiquitin-proteasome pathway"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of protein metabolism with detailed mind maps."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch28_Gene_Regulation_Study_Pack.md",
+    "file_stem": "Ch28_Gene_Regulation_Study_Pack",
+    "title": "Regulation of Gene Expression Study Pack",
+    "primary_topic": "molecular_biology/gene_regulation",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "molecular_biology/transcription",
+      "molecular_biology/translation"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "gene regulation principles",
+      "operon model",
+      "chromatin remodeling",
+      "transcriptional control",
+      "epigenetics"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive study pack with interactive elements and mock exam."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch3_Study_Pack.md",
+    "file_stem": "Ch3_Study_Pack",
+    "title": "Amino Acids, Peptides & Proteins",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Amino Acid Structure",
+      "R-Group Classification",
+      "Acid–Base Chemistry",
+      "Peptide Bonds",
+      "Protein Purification",
+      "Primary Structure",
+      "Levels of Protein Structure"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of amino acids and protein structure with visual aids."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch5_StudyPack.md",
+    "file_stem": "Ch5_StudyPack",
+    "title": "Protein Function Study Pack",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "ligand binding",
+      "induced fit",
+      "myoglobin",
+      "haemoglobin",
+      "allosteric modulation",
+      "sickle cell anaemia",
+      "immunoglobulin structure",
+      "molecular motors",
+      "myosin II",
+      "regulation of muscle contraction"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of protein function with visual aids and key concepts."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch6_Complete_Study_Pack.md",
+    "file_stem": "Ch6_Complete_Study_Pack",
+    "title": "Chapter 6: Enzymes — Complete Study Pack",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "Enzyme definition",
+      "Enzyme specificity",
+      "Enzyme kinetics",
+      "Enzyme components",
+      "Enzyme classification",
+      "Active site",
+      "Transition state"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of enzyme concepts with historical context."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch7_Study_Pack.md",
+    "file_stem": "Ch7_Study_Pack",
+    "title": "Chapter 7: Carbohydrates & Glycobiology",
+    "primary_topic": "biomolecules/carbohydrates",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Monosaccharides & Disaccharides",
+      "Polysaccharides",
+      "Glycoconjugates",
+      "The Sugar Code",
+      "Analytical Methods"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of carbohydrates with interactive elements and clinical connections."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Ch8_Study_Pack.md",
+    "file_stem": "Ch8_Study_Pack",
+    "title": "Chapter 8 Study Pack - Nucleotides and Nucleic Acids",
+    "primary_topic": "biomolecules/nucleic_acids",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "Nucleotide Structure",
+      "DNA Double Helix",
+      "Chargaff's Rules",
+      "PCR",
+      "DNA Sequencing",
+      "Energy Currency",
+      "Enzyme Cofactors",
+      "Second Messengers",
+      "Allosteric Regulators"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of nucleic acids with detailed structure and functions."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter10_StudyPack_00_Index.md",
+    "file_stem": "Chapter10_StudyPack_00_Index",
+    "title": "Chapter 10: Lipids - Complete Study Pack",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric",
+      "cell_signaling",
+      "GAMSAT_practice"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Fatty acid structure and nomenclature",
+      "Saturated vs. unsaturated fatty acids",
+      "Amphipathic nature of membrane lipids",
+      "Eicosanoid biosynthesis",
+      "Lipid extraction methods"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage with practical applications and high-yield facts."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter10_StudyPack_01_MindMap.md",
+    "file_stem": "Chapter10_StudyPack_01_MindMap",
+    "title": "Chapter 10: Lipids - Mind Map & Concept Overview",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Fatty acid structure",
+      "Storage lipids",
+      "Lipid nomenclature",
+      "Lipid functions"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive overview with clear structure and function of lipids."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter10_StudyPack_02_Infographics.md",
+    "file_stem": "Chapter10_StudyPack_02_Infographics",
+    "title": "Chapter 10: Lipids - Visual Infographics",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "diagram_heavy",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Lipid categories",
+      "Fatty acid nomenclature",
+      "Lipid structures"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive visual representation of lipid categories and nomenclature."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter10_StudyPack_03_Tutorial.md",
+    "file_stem": "Chapter10_StudyPack_03_Tutorial",
+    "title": "Lipids - Tutorial Discussion Guide",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "metabolism/fatty_acid_metabolism",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "phosphatidylcholine structure",
+      "Δ vs ω nomenclature",
+      "fatty acid composition",
+      "omega-3 fatty acids",
+      "Mediterranean diet",
+      "fatty acid profiles",
+      "olive oil vs butter",
+      "trans fats",
+      "omega-3/omega-6 ratio"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of lipid concepts with practical examples."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter10_StudyPack_04_MockTest.md",
+    "file_stem": "Chapter10_StudyPack_04_MockTest",
+    "title": "Chapter 10: Lipids - Mock Examination",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "cell_signaling"
+    ],
+    "content_type": "practice_questions",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "fatty acid melting points",
+      "omega nomenclature",
+      "triacylglycerols",
+      "trans fatty acids",
+      "glycerophospholipids",
+      "cardiolipin",
+      "sphingolipids",
+      "ganglioside GM₂ deficiency",
+      "cholesterol functions"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive assessment covers a wide range of lipid topics suitable for advanced study."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter25_DNA_Metabolism_StudyPack.md",
+    "file_stem": "Chapter25_DNA_Metabolism_StudyPack",
+    "title": "Chapter 25: DNA Metabolism — Complete Study Pack",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "DNA replication",
+      "semi-conservative replication",
+      "initiation",
+      "proofreading",
+      "fidelity"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of DNA metabolism with mind maps and infographics."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter2_Water_StudyPack.md",
+    "file_stem": "Chapter2_Water_StudyPack",
+    "title": "Chapter 2: Water — Complete Study Pack",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.3,
+    "difficulty": 3,
+    "key_concepts": [
+      "tetrahedral electron arrangement",
+      "hydrogen bonding",
+      "polarity",
+      "high melting point",
+      "high boiling point",
+      "heat of vaporisation",
+      "strength of hydrogen bonds",
+      "geometry of hydrogen bonds",
+      "lifetime of hydrogen bonds",
+      "crystal lattice",
+      "disordered liquid state",
+      "biological examples"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of water properties and hydrogen bonding, suitable for intermediate-level study."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter4_StudyPack_Complete.md",
+    "file_stem": "Chapter4_StudyPack_Complete",
+    "title": "The Three-Dimensional Structure of Proteins",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Protein 3D structure",
+      "Sequence → Conformation → Function",
+      "Forces driving protein folding",
+      "Protein denaturation & agents",
+      "Misfolding & disease"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive overview with detailed structure and stability factors."
+  },
+  {
+    "subdir": "study_pack",
+    "file": "study_pack\\Chapter9_Study_Pack.md",
+    "file_stem": "Chapter9_Study_Pack",
+    "title": "Chapter 9: DNA-Based Information Technologies Comprehensive Study Pack",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "DNA cloning",
+      "restriction enzymes",
+      "DNA ligase",
+      "PCR",
+      "genomics",
+      "CRISPR/Cas9"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of DNA-based technologies with detailed mind maps and process explanations."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch10_GAMSAT_Lipids_Practice.md",
+    "file_stem": "Ch10_GAMSAT_Lipids_Practice",
+    "title": "Chapter 10: Lipids - GAMSAT Practice Questions",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "GAMSAT_practice"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 3,
+    "key_concepts": [
+      "Fatty acid structure",
+      "Melting point",
+      "Trans and cis isomers",
+      "Hydrogenation",
+      "Functional groups"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive GAMSAT practice questions on fatty acids and their properties."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch11_GAMSAT_35Questions.md",
+    "file_stem": "Ch11_GAMSAT_35Questions",
+    "title": "GAMSAT Practice — Chapter 11: Biological Membranes & Transport",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "cell_signaling"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "Lipid bilayer thermodynamics",
+      "Self-assembly",
+      "Hydrophobic effect",
+      "Critical packing parameter",
+      "Membrane protein topology",
+      "Facilitated diffusion",
+      "Na⁺/K⁺-ATPase",
+      "CFTR",
+      "Blood-brain barrier",
+      "SGLT2 inhibitors",
+      "Membrane transport integration",
+      "hERG channel pharmacology"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of biological membranes and transport mechanisms with a focus on GAMSAT-style questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch12_GAMSAT_Practice_Paper.md",
+    "file_stem": "Ch12_GAMSAT_Practice_Paper",
+    "title": "GAMSAT Practice Paper: Chapter 12 — Biosignaling",
+    "primary_topic": "cell_signaling",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "cAMP signaling",
+      "Gsα activation",
+      "phosphodiesterase inhibition",
+      "PKA activity",
+      "cholera toxin",
+      "β-adrenergic antagonist",
+      "IBMX",
+      "Cl⁻ secretion"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of GAMSAT-level cell signaling concepts."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch13_GAMSAT 模拟试题：生物化学第13章.md",
+    "file_stem": "Ch13_GAMSAT 模拟试题：生物化学第13章",
+    "title": "GAMSAT 模拟试题：生物化学第13章",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "enzymology/kinetics"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 3,
+    "key_concepts": [
+      "自由能与热力学基础",
+      "酶催化反应",
+      "标准自由能变化",
+      "实际自由能变化",
+      "ATP水解的热力学"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "内容覆盖GAMSAT考试相关知识点，练习题丰富"
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch14_GAMSAT_Practice_40Q.md",
+    "file_stem": "Ch14_GAMSAT_Practice_40Q",
+    "title": "GAMSAT Practice Questions on Glycolysis, Gluconeogenesis, and the Pentose Phosphate Pathway",
+    "primary_topic": "metabolism/glycolysis",
+    "secondary_topics": [
+      "metabolism/gluconeogenesis",
+      "metabolism/integration"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 3,
+    "key_concepts": [
+      "Pasteur effect",
+      "glucose consumption",
+      "ethanol production",
+      "ATP production",
+      "antimycin A",
+      "fermentation",
+      "oxidative phosphorylation"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive practice questions with detailed data analysis."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch15_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch15_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Section III Practice Questions: Metabolic Regulation",
+    "primary_topic": "metabolism/glycolysis",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "Metabolic Control Analysis",
+      "flux control coefficients",
+      "glycolysis",
+      "enzyme kinetics",
+      "rate-limiting steps"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of metabolic regulation with a focus on glycolysis and enzyme kinetics, suitable for GAMSAT preparation."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch16_GAMSAT_Mock_Exam_TCA_Cycle.md",
+    "file_stem": "Ch16_GAMSAT_Mock_Exam_TCA_Cycle",
+    "title": "GAMSAT Section 3 Mock Exam: The Citric Acid Cycle",
+    "primary_topic": "metabolism/TCA_cycle",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "PDH complex",
+      "thiamine deficiency",
+      "TCA cycle",
+      "metabolic acidosis",
+      "lactate accumulation"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of TCA cycle and its regulation with GAMSAT focus."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch17_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch17_GAMSAT_Practice_Questions",
+    "title": "Fatty Acid Catabolism Practice Questions",
+    "primary_topic": "metabolism/fatty_acid_metabolism",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "triacylglycerols energy density",
+      "glycogen energy density",
+      "energy reserves in humans",
+      "fatty acid oxidation",
+      "anaerobic limitations of fat",
+      "isotope tracing in β-oxidation"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of fatty acid catabolism with GAMSAT-style questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch18_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch18_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Practice Questions: Amino Acid Oxidation and Urea Production",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 3,
+    "key_concepts": [
+      "Amino acid oxidation",
+      "Urea cycle",
+      "Glutamate dehydrogenase",
+      "Allosteric regulation",
+      "Nitrogen disposal"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of amino acid oxidation and urea cycle with practice questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch19_GAMSAT_Practice.md",
+    "file_stem": "Ch19_GAMSAT_Practice",
+    "title": "Oxidative Phosphorylation Practice Questions",
+    "primary_topic": "metabolism/oxidative_phosphorylation",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "practice_questions",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "respirometer experiment",
+      "oxygen consumption rate",
+      "respiratory control ratio",
+      "ADP activation",
+      "electron transport chain"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive practice questions with detailed explanations."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch20_GAMSAT Section 3 Practice Questions Plant Biochemistry.md",
+    "file_stem": "Ch20_GAMSAT Section 3 Practice Questions Plant Biochemistry",
+    "title": "GAMSAT Section 3 Practice Questions: Plant Biochemistry",
+    "primary_topic": "biomolecules/carbohydrates",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "light absorption spectrum",
+      "exciton transfer",
+      "chlorophyll",
+      "carotenoids",
+      "photosynthesis",
+      "Z-scheme",
+      "proton gradient",
+      "Calvin Cycle"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of GAMSAT relevant plant biochemistry topics with practice questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch21_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch21_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Section III Practice Questions — Lipid Biosynthesis",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "enzymology/kinetics"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "de novo lipogenesis",
+      "enzyme activity",
+      "malonyl-CoA",
+      "AMPK phosphorylation",
+      "fatty acid synthesis",
+      "ACL inhibitor"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of lipid biosynthesis with GAMSAT-style questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch22_GAMSAT_Mock_Questions.md",
+    "file_stem": "Ch22_GAMSAT_Mock_Questions",
+    "title": "GAMSAT Section III Mock Questions - Amino Acid & Nucleotide Biosynthesis",
+    "primary_topic": "GAMSAT_practice",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "molecular_biology/DNA_replication"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "Nitrogen fixation",
+      "Nitrogenase",
+      "Leghemoglobin",
+      "Heterocysts",
+      "Photosystem I",
+      "Photosystem II",
+      "ATP consumption",
+      "Enzyme inactivation",
+      "Oxygen pressure effects"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of GAMSAT-related concepts with practical application questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch23_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch23_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Section III — Chapter 23 Practice Questions",
+    "primary_topic": "GAMSAT_practice",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "practice_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "incretin effect",
+      "GLP-1",
+      "DPP-4",
+      "insulin secretion",
+      "oral glucose tolerance test",
+      "isoglycaemic clamp"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of GAMSAT-related concepts with practical application questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch24_GAMSAT_Practice.md",
+    "file_stem": "Ch24_GAMSAT_Practice",
+    "title": "GAMSAT Section III - Chapter 24 Practice Questions",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "cell_signaling"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "DNA topology",
+      "supercoiling",
+      "topoisomerases",
+      "nucleosomes",
+      "histone code",
+      "telomeres",
+      "chromatin",
+      "clinical applications",
+      "linking number",
+      "DNase I",
+      "gel electrophoresis",
+      "E. coli topoisomerase I",
+      "DNA gyrase",
+      "antibiotic resistance",
+      "gyrA gene mutation",
+      "conjugative plasmid"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of GAMSAT relevant topics with practical application questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch26_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch26_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Section III Practice Questions — RNA Metabolism",
+    "primary_topic": "molecular_biology/transcription",
+    "secondary_topics": [
+      "enzymology/inhibition",
+      "cell_signaling"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "RNA polymerase sensitivity",
+      "α-amanitin toxicity",
+      "hepatotoxicity",
+      "RNA metabolism",
+      "enzyme inhibition"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of RNA metabolism with GAMSAT focus."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch27_GAMSAT_Mock_Test.md",
+    "file_stem": "Ch27_GAMSAT_Mock_Test",
+    "title": "GAMSAT Section 3 Mock Test: Protein Metabolism",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "ribosome",
+      "translation",
+      "antibiotics",
+      "protein synthesis",
+      "premature chain termination",
+      "peptidyl transferase",
+      "selective toxicity"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of protein metabolism with GAMSAT-focused questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch5_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch5_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Section III Chapter 5: Protein Function Practice Question Bank",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "practice_questions",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "Langmuir Isotherm",
+      "dissociation constant (Kd)",
+      "receptor occupancy",
+      "binding affinity",
+      "hyperbolic binding curve"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive practice questions with detailed answers for understanding protein function and binding kinetics."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch6_GAMSAT_Ch6_Enzymes_100Q.md",
+    "file_stem": "Ch6_GAMSAT_Ch6_Enzymes_100Q",
+    "title": "GAMSAT Section III Chapter 6: Enzymes",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "enzyme fundamentals",
+      "classification",
+      "active site",
+      "MM kinetics",
+      "inhibition types",
+      "catalytic mechanisms",
+      "serine proteases",
+      "covalent/acid-base catalysis",
+      "allosteric regulation",
+      "covalent regulation",
+      "drug targets",
+      "clinical diagnostics",
+      "pH/temperature",
+      "advanced integration",
+      "synthesis questions"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of enzyme-related concepts with a focus on GAMSAT exam preparation."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch7_GAMSAT_Practice_Questions.md",
+    "file_stem": "Ch7_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Section III - Chapter 7: Carbohydrates & Glycobiology",
+    "primary_topic": "biomolecules/carbohydrates",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 3,
+    "key_concepts": [
+      "Monosaccharide structure",
+      "Stereochemistry",
+      "Mutarotation",
+      "Epimers",
+      "Enantiomers",
+      "Anomers",
+      "Glycobiology"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of carbohydrates with GAMSAT focus."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch8_GAMSAT_Ch8_Practice_Questions.md",
+    "file_stem": "Ch8_GAMSAT_Ch8_Practice_Questions",
+    "title": "GAMSAT Section III Practice Questions - Chapter 8: Nucleotides and Nucleic Acids",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "base pairing geometry",
+      "DNA structure",
+      "hydrogen bonding",
+      "base pair stability",
+      "GC content",
+      "melting temperature"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of DNA structure and base pairing with GAMSAT-style questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Ch9_GAMSAT_Chapter9_Mock_Exam.md",
+    "file_stem": "Ch9_GAMSAT_Chapter9_Mock_Exam",
+    "title": "GAMSAT Section III: DNA-Based Information Technologies",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "restriction enzymes",
+      "DNA cleavage",
+      "sticky ends",
+      "blunt ends",
+      "ligation",
+      "fragment pattern"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of DNA-based technologies with MCQs."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Chapter25_GAMSAT_Practice_Questions.md",
+    "file_stem": "Chapter25_GAMSAT_Practice_Questions",
+    "title": "GAMSAT Section III Practice Questions - DNA Metabolism",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "Meselson-Stahl experiment",
+      "DNA replication models",
+      "gyrase inhibition",
+      "DNA gyrase",
+      "negative supercoils"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of DNA replication and gyrase inhibition with GAMSAT-style questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\Chapter4_GAMSAT_60Questions.md",
+    "file_stem": "Chapter4_GAMSAT_60Questions",
+    "title": "GAMSAT 模拟试题集 Chapter 4: The Three-Dimensional Structure of Proteins",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "molecular_biology/gene_regulation"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 3,
+    "key_concepts": [
+      "peptide bond",
+      "C–N bond rotation",
+      "Ramachandran plot",
+      "Proline structure",
+      "Glycine flexibility"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of protein structure and GAMSAT-specific questions."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\GAMSAT-style Practice Set  I (Chapter 28 Regulation of Gene Expression) — 24 Questions + Answer Key.md",
+    "file_stem": "GAMSAT-style Practice Set  I (Chapter 28 Regulation of Gene Expression) — 24 Questions + Answer Key",
+    "title": "GAMSAT-style Practice Set I: Regulation of Gene Expression",
+    "primary_topic": "molecular_biology/gene_regulation",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "enzymology/kinetics"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "lac operon",
+      "catabolite repression",
+      "operator mutations",
+      "lacI",
+      "lacY",
+      "lacZ"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of bacterial operon regulation with MCQs and rationales."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\GAMSAT-style Practice Set 2 (Chapter 28 Gene Regulation) — 45 Questions + Answer Key.md",
+    "file_stem": "GAMSAT-style Practice Set 2 (Chapter 28 Gene Regulation) — 45 Questions + Answer Key",
+    "title": "GAMSAT-style Practice Set 2: Gene Regulation",
+    "primary_topic": "molecular_biology/gene_regulation",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "enzymology/kinetics"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 4,
+    "key_concepts": [
+      "lac promoter",
+      "GFP",
+      "catabolite repression",
+      "operator",
+      "allolactose",
+      "CRP",
+      "attenuation",
+      "trp leader",
+      "termination hairpin"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive practice set with passage-based reasoning and data interpretation."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\GAMSAT_Chapter2_Water_MockExam.md",
+    "file_stem": "GAMSAT_Chapter2_Water_MockExam",
+    "title": "GAMSAT Section III - Water",
+    "primary_topic": "biomolecules/nucleic_acids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "cell_signaling"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "hydrogen bonding",
+      "water structure",
+      "boiling point",
+      "isotopic effects",
+      "bond angles"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of water properties and hydrogen bonding relevant to GAMSAT."
+  },
+  {
+    "subdir": "GAMSAT-style Practice Set",
+    "file": "GAMSAT-style Practice Set\\GAMSAT_Chapter3_Practice_Questions.md",
+    "file_stem": "GAMSAT_Chapter3_Practice_Questions",
+    "title": "GAMSAT Practice Question Bank - Amino Acids, Peptides & Proteins",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "molecular_biology/gene_regulation"
+    ],
+    "content_type": "GAMSAT_questions",
+    "gamsat_relevance": 0.9,
+    "difficulty": 3,
+    "key_concepts": [
+      "alpha-amino acids",
+      "chiral centre",
+      "L-stereoisomers",
+      "D,L system",
+      "R-group polarity",
+      "single-letter codes"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of amino acid structure and stereochemistry with GAMSAT-style questions."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Biochem_Ch5_Advanced_Exploration.md",
+    "file_stem": "Biochem_Ch5_Advanced_Exploration",
+    "title": "Advanced Exploration in Protein Function",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Enzyme kinetics",
+      "Allosteric enzymes",
+      "Conformational switch",
+      "Molecular recognition",
+      "Protein evolution",
+      "Glycoproteins",
+      "DNA-binding proteins",
+      "Haemoglobin & Oxygen Metabolism"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of enzyme kinetics and protein function with cross-chapter connections."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Biochemistry_Ch2_Water.md",
+    "file_stem": "Biochemistry_Ch2_Water",
+    "title": "Chapter 2: Water in Biochemistry",
+    "primary_topic": "biomolecules/general_biochemistry",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 2,
+    "key_concepts": [
+      "Water as universal solvent",
+      "Water molecule polarity",
+      "Hydrogen bonding",
+      "Water's physical properties",
+      "Solubility of biomolecules"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of water's role in biochemistry, including its physical properties and interactions with biomolecules."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch11_Biological_Membranes_and_Transport.md",
+    "file_stem": "Ch11_Biological_Membranes_and_Transport",
+    "title": "Biological Membranes and Transport",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "biomolecules/proteins",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "fluid mosaic model",
+      "membrane structure",
+      "lipid classification",
+      "ion channels",
+      "Na⁺/K⁺-ATPase",
+      "membrane proteins",
+      "membrane transport defects",
+      "compartmentalization",
+      "selective permeability",
+      "signal reception",
+      "energy conversion",
+      "cholesterol and fluidity",
+      "statins"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of membrane structure and function with clinical relevance."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch12_Biosignaling_Advanced.md",
+    "file_stem": "Ch12_Biosignaling_Advanced",
+    "title": "Advanced Exploration in Biosignaling",
+    "primary_topic": "cell_signaling",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "biosignaling integration",
+      "GPCR structures",
+      "kinase inhibitor design",
+      "nuclear receptor regulation",
+      "cytokine signaling",
+      "neuroscience signaling",
+      "pharmacology ADME"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of advanced biosignaling concepts with interdisciplinary connections."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch13_Advanced_Frontiers.md",
+    "file_stem": "Ch13_Advanced_Frontiers",
+    "title": "Advanced Exploration of Bioenergetics & Biochemical Reactions",
+    "primary_topic": "metabolism/glycolysis",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Bioenergetics",
+      "Metabolic pathways",
+      "Enzyme kinetics",
+      "Redox reactions",
+      "Thermodynamics in biochemistry"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of bioenergetics and its connections across various biochemistry topics and disciplines."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch14_Advanced_Exploration.md",
+    "file_stem": "Ch14_Advanced_Exploration",
+    "title": "Advanced Exploration of Glucose Metabolism",
+    "primary_topic": "metabolism/glycolysis",
+    "secondary_topics": [
+      "metabolism/TCA_cycle",
+      "metabolism/oxidative_phosphorylation"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Glucose metabolism central hub",
+      "Metabolic crossroads",
+      "Regulatory network",
+      "Hormonal control"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of glucose metabolism and its integration with other metabolic pathways."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch15_Metabolic_Regulation.md",
+    "file_stem": "Ch15_Metabolic_Regulation",
+    "title": "Principles of Metabolic Regulation",
+    "primary_topic": "metabolism/glycolysis",
+    "secondary_topics": [
+      "metabolism/gluconeogenesis",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Metabolic pathway regulation",
+      "Flux control coefficients",
+      "Glycolysis vs. gluconeogenesis",
+      "Glycogen metabolism",
+      "Hormonal coordination",
+      "Allosteric regulation",
+      "Michaelis-Menten kinetics",
+      "Covalent modification",
+      "Protein-protein interaction",
+      "Hormonal signaling",
+      "Transcriptional control"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of metabolic regulation with detailed explanation of allosteric regulation and its key enzymes."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch16_The_Citric_Acid_Cycle.md",
+    "file_stem": "Ch16_The_Citric_Acid_Cycle",
+    "title": "The Citric Acid Cycle",
+    "primary_topic": "metabolism/TCA_cycle",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Acetyl-CoA production",
+      "Eight reactions of the cycle",
+      "Regulation of the cycle",
+      "PDH complex",
+      "Oxidative decarboxylation of pyruvate",
+      "Regulation of PDH complex"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of the TCA cycle with detailed mechanisms and regulation."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch17_Fatty_Acid_Catabolism.md",
+    "file_stem": "Ch17_Fatty_Acid_Catabolism",
+    "title": "Fatty Acid Catabolism",
+    "primary_topic": "metabolism/fatty_acid_metabolism",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "β-oxidation",
+      "fatty acid metabolism",
+      "lipolysis",
+      "chylomicrons",
+      "albumin-bound FAs"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Comprehensive coverage of fatty acid digestion, mobilization, and transport."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch18_Advanced_Frontiers.md",
+    "file_stem": "Ch18_Advanced_Frontiers",
+    "title": "Advanced Amino Acid Metabolism Exploration",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "Amino acid catabolism integration",
+      "Cross-chapter metabolic connections",
+      "Krebs bicycle coordination",
+      "Epigenetic influences"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive exploration with interdisciplinary connections."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch19_Advanced_Exploration.md",
+    "file_stem": "Ch19_Advanced_Exploration",
+    "title": "Oxidative Phosphorylation Frontiers",
+    "primary_topic": "metabolism/oxidative_phosphorylation",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle",
+      "metabolism/fatty_acid_metabolism",
+      "metabolism/amino_acid_catabolism",
+      "cell_signaling",
+      "molecular_biology/gene_regulation"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 4,
+    "key_concepts": [
+      "OxPhos integration",
+      "Cross-chapter connections",
+      "Metabolic pathways",
+      "Research frontiers",
+      "Industry applications",
+      "Deep-dive exploration"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive exploration with advanced content and interdisciplinary connections."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch20_Advanced_Exploration_Frontiers.md",
+    "file_stem": "Ch20_Advanced_Exploration_Frontiers",
+    "title": "Advanced Exploration of Photosynthesis",
+    "primary_topic": "biomolecules/nucleic_acids",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Photosynthesis and cellular respiration",
+      "Cross-chapter connections",
+      "Energy coupling",
+      "Thermodynamic inverses",
+      "Bioenergetics integration"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive exploration of photosynthesis with strong bioenergetics and metabolic connections."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch21_Advanced_Exploration.md",
+    "file_stem": "Ch21_Advanced_Exploration",
+    "title": "Lipid Biosynthesis: Frontiers & Applications",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle",
+      "cell_signaling"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Lipid biosynthesis integration",
+      "Metabolic web",
+      "Cross-chapter connections",
+      "Biosignaling & membranes",
+      "Hormonal regulation"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive exploration of lipid biosynthesis with cross-chapter connections and research frontiers."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch22_Biosynthesis_AminoAcids_Nucleotides.md",
+    "file_stem": "Ch22_Biosynthesis_AminoAcids_Nucleotides",
+    "title": "Biosynthesis of Amino Acids, Nucleotides, and Related Molecules",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "biomolecules/nucleic_acids",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Nitrogen cycle",
+      "Amino acid biosynthesis",
+      "Nucleotide synthesis",
+      "Nitrogen fixation",
+      "Ammonia assimilation"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of nitrogen metabolism and amino acid biosynthesis with clear diagrams."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch23_Advanced_Exploration.md",
+    "file_stem": "Ch23_Advanced_Exploration",
+    "title": "Advanced Exploration in Metabolic Regulation",
+    "primary_topic": "metabolism/integration",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle",
+      "metabolism/oxidative_phosphorylation"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "metabolic integration",
+      "signal transduction",
+      "hormonal regulation",
+      "pathway integration"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive exploration of metabolic regulation with cross-disciplinary connections."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch24_Genes_and_Chromosomes.md",
+    "file_stem": "Ch24_Genes_and_Chromosomes",
+    "title": "Genes and Chromosomes Principles of Biochemistry",
+    "primary_topic": "molecular_biology/gene_regulation",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "chromosomal elements",
+      "DNA supercoiling",
+      "chromosome structure",
+      "genome size",
+      "viral genomes",
+      "bacterial chromosomes",
+      "eukaryotic chromosomes"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of gene regulation and chromosome structure with some complexity."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch26_RNA_Metabolism_生化第26章_RNA代谢.md",
+    "file_stem": "Ch26_RNA_Metabolism_生化第26章_RNA代谢",
+    "title": "RNA Metabolism",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "molecular_biology/transcription",
+      "molecular_biology/translation"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "DNA-dependent RNA synthesis",
+      "RNA processing",
+      "reverse transcription",
+      "RNA polymerase",
+      "transcription initiation",
+      "elongation",
+      "termination",
+      "σ factor",
+      "RNA processing mechanisms"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of RNA metabolism with detailed explanations of transcription and processing."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\ch27_advanced_exploration.md",
+    "file_stem": "ch27_advanced_exploration",
+    "title": "Advanced Exploration of Protein Metabolism",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Protein metabolism",
+      "Cross-chapter connections",
+      "Frontier research",
+      "Deep-dive topics"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive exploration of protein metabolism with strong connections to other biochemistry topics."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch28_Gene_Regulation.md",
+    "file_stem": "Ch28_Gene_Regulation",
+    "title": "Regulation of Gene Expression",
+    "primary_topic": "molecular_biology/gene_regulation",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "gene regulation",
+      "chromatin remodeling",
+      "transcriptional regulation",
+      "post-transcriptional regulation",
+      "translational regulation",
+      "post-translational regulation",
+      "operons",
+      "repressors",
+      "environmental response"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of gene regulation mechanisms with a focus on prokaryotic and eukaryotic systems."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch3_Amino_Acids_Peptides_Proteins.md",
+    "file_stem": "Ch3_Amino_Acids_Peptides_Proteins",
+    "title": "Principles of Biochemistry - Amino Acids, Peptides, and Proteins",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "biomolecules/proteins",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "α-amino acid structure",
+      "chirality",
+      "amino acid classification",
+      "peptide bond formation",
+      "protein structure levels",
+      "evolutionary relationships"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of amino acids and proteins with a focus on structure and function."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch6_Advanced_Enzymes.md",
+    "file_stem": "Ch6_Advanced_Enzymes",
+    "title": "Advanced Exploration of Enzymes",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Enzyme as protein",
+      "Enzyme activity and denaturation",
+      "Enzyme in metabolism",
+      "Enzyme and thermodynamics",
+      "Enzyme and genetics",
+      "Enzyme and pharmacology",
+      "Directed evolution",
+      "AI-assisted enzyme design"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of enzyme principles with interdisciplinary connections."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Ch8_Nucleotides_Nucleic_Acids.md",
+    "file_stem": "Ch8_Nucleotides_Nucleic_Acids",
+    "title": "Nucleotides & Nucleic Acids",
+    "primary_topic": "biomolecules/nucleic_acids",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.8,
+    "difficulty": 3,
+    "key_concepts": [
+      "nucleotide structure",
+      "DNA vs RNA",
+      "DNA denaturation",
+      "PCR",
+      "DNA sequencing"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of nucleic acid structure and function."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Chapter10_Lipids_Presentation.md",
+    "file_stem": "Chapter10_Lipids_Presentation",
+    "title": "Lipids Structure Function and Biological Significance",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "lipid definition",
+      "fatty acid structure",
+      "storage lipids",
+      "membrane lipids",
+      "lipid signaling",
+      "fat-soluble vitamins",
+      "lipid analysis techniques"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of lipid structure and function with clear diagrams."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Chapter25_DNA_Metabolism.md",
+    "file_stem": "Chapter25_DNA_Metabolism",
+    "title": "DNA Metabolism",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "DNA replication",
+      "Meselson-Stahl experiment",
+      "semi-conservative replication",
+      "replication fork",
+      "leading strand",
+      "lagging strand",
+      "Okazaki fragments",
+      "DNA polymerases",
+      "RNA primers"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of DNA replication processes and key enzymes."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Chapter4_Protein_Structure_Advanced.md",
+    "file_stem": "Chapter4_Protein_Structure_Advanced",
+    "title": "Protein 3D Structure and Interdisciplinary Connections",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 4,
+    "key_concepts": [
+      "Protein structure and function",
+      "Interdisciplinary connections",
+      "Structural biology techniques",
+      "Computational modeling"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of protein structure and its interdisciplinary applications."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Chapter7_Carbohydrates_Glycobiology.md",
+    "file_stem": "Chapter7_Carbohydrates_Glycobiology",
+    "title": "Carbohydrates and Glycobiology",
+    "primary_topic": "biomolecules/carbohydrates",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "Monosaccharides & Disaccharides",
+      "Polysaccharides",
+      "Glycoconjugates",
+      "The Sugar Code",
+      "Analytical methods"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of carbohydrate structure and function."
+  },
+  {
+    "subdir": "ppt",
+    "file": "ppt\\Chapter9_DNA_Technologies.md",
+    "file_stem": "Chapter9_DNA_Technologies",
+    "title": "DNA-Based Information Technologies",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "lecture_notes",
+    "gamsat_relevance": 0.5,
+    "difficulty": 3,
+    "key_concepts": [
+      "DNA cloning",
+      "recombinant DNA technology",
+      "restriction enzymes",
+      "DNA ligase",
+      "PCR techniques",
+      "CRISPR/Cas9",
+      "DNA microarray data"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of DNA cloning and related technologies."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch10_Python_Projects_Documentation.md",
+    "file_stem": "Ch10_Python_Projects_Documentation",
+    "title": "Chapter 10: Lipids - Python Programming Projects",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "fatty acid nomenclature",
+      "molecular properties",
+      "melting point prediction",
+      "fatty acid classification",
+      "algorithm design"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of lipid biochemistry with a focus on computational approaches."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch11_Python_Projects_Documentation.md",
+    "file_stem": "Ch11_Python_Projects_Documentation",
+    "title": "Python Programming Projects in Membrane Biology",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "biomolecules/lipids",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "membrane biophysics",
+      "lipid bilayer modeling",
+      "temperature and fluidity",
+      "cholesterol effects",
+      "lateral diffusion",
+      "phase transition"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "In-depth exploration of lipid bilayer properties and cholesterol's role, with a focus on computational modeling."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch12_Python_Projects_README.md",
+    "file_stem": "Ch12_Python_Projects_README",
+    "title": "Chapter 12 Biosignaling — Python Programming Projects",
+    "primary_topic": "cell_signaling",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 4,
+    "key_concepts": [
+      "signal transduction",
+      "ODE simulation",
+      "cell cycle modeling",
+      "pharmacology"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of signal transduction with computational methods."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch13_Python_Projects_Documentation.md",
+    "file_stem": "Ch13_Python_Projects_Documentation",
+    "title": "Python Programming Projects — Documentation",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "free energy landscape",
+      "ATP chemistry",
+      "biochemical coupling",
+      "thermodynamic equations",
+      "Python functions",
+      "matplotlib figures"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive documentation with practical application of biochemistry concepts in Python programming."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch14_Python_Lab_Guide.md",
+    "file_stem": "Ch14_Python_Lab_Guide",
+    "title": "Python Programming Projects in Biochemistry",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "metabolism/glycolysis",
+      "enzymology/kinetics",
+      "enzymology/allosteric"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "Michaelis-Menten kinetics",
+      "allosteric regulation",
+      "NAD⁺ recycling",
+      "ODE simulation",
+      "linear algebra",
+      "mass balance",
+      "Warburg effect",
+      "drug target analysis"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of biochemistry concepts through Python programming."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch15_Python_Lab_Guide.md",
+    "file_stem": "Ch15_Python_Lab_Guide",
+    "title": "Chapter 15: Principles of Metabolic Regulation — Python Programming Lab",
+    "primary_topic": "metabolism/integration",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/allosteric"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "Metabolic Control Analysis",
+      "flux control coefficients",
+      "Summation Theorem",
+      "allosteric regulation",
+      "signal amplification",
+      "phosphorylation cascade"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive lab exercises with Python programming, suitable for advanced learners."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch16_Python_Exploration_Guide.md",
+    "file_stem": "Ch16_Python_Exploration_Guide",
+    "title": "The Citric Acid Cycle — Python Programming Exploration",
+    "primary_topic": "metabolism/TCA_cycle",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "TCA cycle kinetics",
+      "Michaelis-Menten kinetics",
+      "regulation of TCA cycle",
+      "ODE numerical integration",
+      "stochastic modeling",
+      "linear programming (FBA)"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration with practical application of Python in biochemistry"
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch17_Python_Study_Pack_README.md",
+    "file_stem": "Ch17_Python_Study_Pack_README",
+    "title": "Python Programming Study Pack: Fatty Acid Catabolism",
+    "primary_topic": "metabolism/fatty_acid_metabolism",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "β-oxidation",
+      "ATP yield",
+      "fatty acid metabolism",
+      "Python programming",
+      "ODE modeling"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of fatty acid catabolism with Python programming exercises."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch18_Python_Projects_Guide.md",
+    "file_stem": "Ch18_Python_Projects_Guide",
+    "title": "Python Programming Projects - Amino Acid Oxidation and Urea Production",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/allosteric",
+      "metabolism/glycolysis",
+      "metabolism/TCA_cycle",
+      "metabolism/oxidative_phosphorylation"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "Urea cycle kinetics",
+      "Enzyme kinetics",
+      "Allosteric regulation",
+      "Metabolic pathways",
+      "Python programming"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of urea cycle with Python programming, suitable for advanced learners."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch19_Python_Projects.md",
+    "file_stem": "Ch19_Python_Projects",
+    "title": "Python Programming Projects for Oxidative Phosphorylation",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "metabolism/oxidative_phosphorylation",
+      "python_bioinformatics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "ETC kinetic modeling",
+      "ODEs in biochemistry",
+      "stochastic simulation",
+      "parameter perturbation"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "Good balance of theoretical and practical aspects, suitable for advanced learners."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch20_Python_Projects.md",
+    "file_stem": "Ch20_Python_Projects",
+    "title": "Python Programming Projects in Biochemistry",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "Redox potential",
+      "Photon energy",
+      "Gibbs free energy",
+      "Chemiosmotic coupling",
+      "Enzyme kinetics",
+      "Photosynthesis",
+      "Z-scheme",
+      "RuBisCO",
+      "C₃/C₄/CAM efficiency"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of photosynthesis and enzyme kinetics with Python programming exercises."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch21_Python_Projects_Guide.md",
+    "file_stem": "Ch21_Python_Projects_Guide",
+    "title": "Lipid Biosynthesis Python Projects",
+    "primary_topic": "biomolecules/lipids",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/kinetics",
+      "metabolism/glycolysis"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "Fatty acid synthase cycle",
+      "Energy economy",
+      "Object-oriented design",
+      "FAS cycle simulation",
+      "Citrate shuttle analysis",
+      "Metabolic network modeling"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive code-based exploration with visualizations"
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch23_Python_Projects_Guide.md",
+    "file_stem": "Ch23_Python_Projects_Guide",
+    "title": "Python Programming Projects in Biochemistry",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "biomolecules/amino_acids",
+      "metabolism/glycolysis",
+      "metabolism/integration"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 3,
+    "key_concepts": [
+      "ODE modeling",
+      "feedback systems",
+      "signal transduction",
+      "stochastic simulation",
+      "Monte Carlo",
+      "machine learning",
+      "data analysis"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Good coverage of biochemistry concepts with a focus on Python implementation."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch24_Python_Lab_Guide.md",
+    "file_stem": "Ch24_Python_Lab_Guide",
+    "title": "Python Programming Explorations in Biochemistry",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "DNA topology",
+      "supercoiling",
+      "topoisomerases",
+      "nucleosomes",
+      "histone code",
+      "gene regulation",
+      "topology calculation",
+      "simulation",
+      "data visualization"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive introduction to DNA topology and chromatin analysis using Python."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch26_Python_Projects_Guide.md",
+    "file_stem": "Ch26_Python_Projects_Guide",
+    "title": "RNA Metabolism Python Projects",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "molecular_biology/transcription",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "RNA transcription",
+      "promoter recognition",
+      "transcription fidelity",
+      "termination mechanisms"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of transcription processes with Python simulations."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch27_Python_Lab_Guide.md",
+    "file_stem": "Ch27_Python_Lab_Guide",
+    "title": "Protein Metabolism — Python Programming Lab",
+    "primary_topic": "biomolecules/amino_acids",
+    "secondary_topics": [
+      "molecular_biology/translation",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "Genetic code",
+      "Translation process",
+      "Ribosome mechanism",
+      "Mutation analysis",
+      "Codon optimization",
+      "Protein synthesis"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of translation and protein metabolism with Python programming exercises."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch28_Project_1_lac_operon_documentation.md",
+    "file_stem": "Ch28_Project_1_lac_operon_documentation",
+    "title": "lac Operon Expression Predictor",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "cell_signaling"
+    ],
+    "content_type": "python_bioinformatics",
+    "gamsat_relevance": 0.3,
+    "difficulty": 3,
+    "key_concepts": [
+      "lac operon regulation",
+      "kinetics of gene expression",
+      "mutation effects",
+      "dynamic simulation",
+      "ODE modeling"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "In-depth exploration of lac operon dynamics with Python simulation."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch28_Project_2_trp_attenuation_documentation.md",
+    "file_stem": "Ch28_Project_2_trp_attenuation_documentation",
+    "title": "trp Operon Attenuation Monte Carlo Simulation",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "molecular_biology/gene_regulation",
+      "other"
+    ],
+    "content_type": "python_bioinformatics",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "Monte Carlo simulation",
+      "ribosome stalling",
+      "attenuation",
+      "Trp codons",
+      "stalling rules",
+      "switch point"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "In-depth exploration of enzyme kinetics and gene regulation with practical coding exercises."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch28_Project_3_GAL_network_documentation.md",
+    "file_stem": "Ch28_Project_3_GAL_network_documentation",
+    "title": "Yeast GAL Regulation Simulator",
+    "primary_topic": "molecular_biology/gene_regulation",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "cell_signaling"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "GAL regulation",
+      "eukaryotic gene regulation",
+      "chromatin accessibility",
+      "coactivator recruitment",
+      "simulation",
+      "carbon source switching"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "In-depth exploration of yeast GAL regulation with a focus on simulation and computational biology."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch2_Python_Exercises_.md",
+    "file_stem": "Ch2_Python_Exercises_",
+    "title": "Python编程探索题",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "酸碱滴定曲线模拟",
+      "pH计算",
+      "缓冲系统仿真",
+      "Python编程"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 2,
+    "notes": "内容涉及Python编程与生物化学知识结合，适合有一定编程基础的学习者。"
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch3_Python_Exercises_README.md",
+    "file_stem": "Ch3_Python_Exercises_README",
+    "title": "Python Programming Exercises - BIOL20001",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "practice_questions",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "Python programming",
+      "Peptide properties",
+      "Protein purification",
+      "Biochemical calculations",
+      "pH titration curves",
+      "Specific activity",
+      "Purification fold",
+      "Yield"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of Python programming in biochemistry with practical exercises."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch4_Python_Projects_Documentation.md",
+    "file_stem": "Ch4_Python_Projects_Documentation",
+    "title": "Python Programming Projects in Biochemistry",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "Ramachandran plot",
+      "protein folding",
+      "Monte Carlo simulation",
+      "amyloidogenesis",
+      "proteostasis network"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of protein structure and function through computational methods."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch5_Python_Projects_Documentation.md",
+    "file_stem": "Ch5_Python_Projects_Documentation",
+    "title": "Chapter 5: Protein Function — Python Programming Projects",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "enzymology/inhibition",
+      "enzymology/allosteric",
+      "cell_signaling",
+      "other"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 4,
+    "key_concepts": [
+      "Quantitative Protein–Ligand Binding",
+      "Monte Carlo Polymerisation Simulation",
+      "Antibody Engineering",
+      "Biochemical Equations",
+      "Computational Models"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth computational exploration of protein function with Python programming."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch6_Python_Projects_Documentation.md",
+    "file_stem": "Ch6_Python_Projects_Documentation",
+    "title": "Chapter 6: Enzymes — Python Programming Projects",
+    "primary_topic": "enzymology/kinetics",
+    "secondary_topics": [
+      "enzymology/inhibition",
+      "enzymology/allosteric"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "Michaelis-Menten kinetics",
+      "energy landscapes",
+      "catalytic mechanisms",
+      "drug inhibitor design",
+      "non-linear regression"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive Python-based projects with real-world applications."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch7_Python_Programming - DOCUMENTATION.md",
+    "file_stem": "Ch7_Python_Programming - DOCUMENTATION",
+    "title": "Python Programming Projects: Carbohydrates & Glycobiology",
+    "primary_topic": "biomolecules/carbohydrates",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "polysaccharide conformation",
+      "glycobiology",
+      "Python simulation",
+      "kinetic models",
+      "molecular geometry"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 2,
+    "notes": "In-depth exploration of carbohydrate structures using Python programming."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Ch8_Python_Projects_Documentation.md",
+    "file_stem": "Ch8_Python_Projects_Documentation",
+    "title": "Python Programming Projects - Nucleotides and Nucleic Acids",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "molecular_biology/DNA_replication",
+      "molecular_biology/transcription",
+      "molecular_biology/translation"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.2,
+    "difficulty": 3,
+    "key_concepts": [
+      "Python programming",
+      "Nucleic acid analysis",
+      "Sequence validation",
+      "Chargaff's rules",
+      "Reverse complement",
+      "Palindrome sequences",
+      "DNA melting temperature",
+      "Transcription and translation"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Good coverage of computational aspects of nucleic acid analysis with Python."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Chapter 22 Python Programming Projects.md",
+    "file_stem": "Chapter 22 Python Programming Projects",
+    "title": "Python Programming Projects for Amino Acid & Nucleotide Biosynthesis",
+    "primary_topic": "python_bioinformatics",
+    "secondary_topics": [
+      "biomolecules/amino_acids",
+      "biomolecules/nucleic_acids"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.0,
+    "difficulty": 3,
+    "key_concepts": [
+      "Amino acid biosynthesis network",
+      "Enzyme deficiency simulation",
+      "Metabolic pathway modeling",
+      "Visualization of biosynthetic pathways",
+      "Michaelis-Menten kinetics",
+      "Feedback inhibition"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "In-depth exploration of biochemistry concepts through Python programming."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Chapter25_Python_Lab_Guide.md",
+    "file_stem": "Chapter25_Python_Lab_Guide",
+    "title": "Chapter 25: DNA Metabolism — Python Programming Lab",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "python_bioinformatics",
+      "enzymology/kinetics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "DNA replication fork simulation",
+      "fidelity systems",
+      "error correction",
+      "Python programming",
+      "object-oriented modeling"
+    ],
+    "has_practice_questions": false,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive lab with hands-on coding projects, suitable for advanced learners."
+  },
+  {
+    "subdir": "python_project",
+    "file": "python_project\\Chapter9_Python_Exercises_Guide.md",
+    "file_stem": "Chapter9_Python_Exercises_Guide",
+    "title": "Chapter 9: DNA-Based Information Technologies - Python Programming Exercises",
+    "primary_topic": "molecular_biology/DNA_replication",
+    "secondary_topics": [
+      "enzymology/kinetics",
+      "python_bioinformatics"
+    ],
+    "content_type": "python_code",
+    "gamsat_relevance": 0.3,
+    "difficulty": 4,
+    "key_concepts": [
+      "restriction enzymes",
+      "DNA digestion",
+      "gel electrophoresis",
+      "PCR primer design",
+      "CRISPR sgRNA design",
+      "PAM recognition",
+      "guide scoring",
+      "off-target analysis"
+    ],
+    "has_practice_questions": true,
+    "estimated_wiki_pages": 3,
+    "notes": "Comprehensive coverage of DNA-based information technologies with practical Python exercises."
+  }
+]
